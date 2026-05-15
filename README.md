@@ -1,0 +1,1 @@
+# akachan-note-ai-legal
